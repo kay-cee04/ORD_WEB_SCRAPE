@@ -1,0 +1,288 @@
+[
+  {
+    "dataset_id": "ord_dataset-00005539a1e04c809a9a78647bea649c",
+    "raw": {
+      "aryl halide": [
+        {
+          "value": "C1CC1NC2=CC(=NC3=C(C=NN23)C#N)Cl",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "solvent": [
+        {
+          "value": "CC(=O)N(C)C",
+          "reaction_role": "SOLVENT"
+        }
+      ],
+      "amine": [
+        {
+          "value": "CC(=O)NC1=C(C=CC(=C1)N)N(C)CCN(C)C",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "ligand": [],
+      "metal": [
+        {
+          "value": "CC1(C2=C(C(=CC=C2)P(C3=CC=CC=C3)C4=CC=CC=C4)OC5=C1C=CC=C5P(C6=CC=CC=C6)C7=CC=CC=C7)C",
+          "reaction_role": "CATALYST"
+        },
+        {
+          "value": "C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.[Pd].[Pd]",
+          "reaction_role": "CATALYST"
+        }
+      ],
+      "base": [
+        {
+          "value": "C(=O)([O-])[O-].[Cs+].[Cs+]",
+          "reaction_role": "REAGENT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-00005539a1e04c809a9a78647bea649c",
+    "raw": {
+      "aryl halide": [
+        {
+          "value": "CC1=CN=C(N=C1C2=C3C=CC=CN3N=C2)Cl",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "solvent": [
+        {
+          "value": "C1COCCO1",
+          "reaction_role": "SOLVENT"
+        }
+      ],
+      "amine": [
+        {
+          "value": "CC(=O)N1CCC2=CC(=C(C=C21)N)OC",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "ligand": [],
+      "metal": [
+        {
+          "value": "C1=CC=C(C=C1)P(C2=CC=CC=C2)C3=C(C4=CC=CC=C4C=C3)C5=C(C=CC6=CC=CC=C65)P(C7=CC=CC=C7)C8=CC=CC=C8",
+          "reaction_role": "CATALYST"
+        },
+        {
+          "value": "CC(=O)O.CC(=O)O.[Pd]",
+          "reaction_role": "CATALYST"
+        }
+      ],
+      "base": [
+        {
+          "value": "C(=O)([O-])[O-].[Cs+].[Cs+]",
+          "reaction_role": "REAGENT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-00005539a1e04c809a9a78647bea649c",
+    "raw": {
+      "aryl halide": [
+        {
+          "value": "C1=CC=NC(=C1)Br",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "solvent": [],
+      "amine": [
+        {
+          "value": "C1CNCCC12OCCO2",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "ligand": [],
+      "metal": [
+        {
+          "value": "CC(C)C1=CC(=C(C(=C1)C(C)C)C2=CC=CC=C2P(C3CCCCC3)C4CCCCC4)C(C)C",
+          "reaction_role": "CATALYST"
+        },
+        {
+          "value": "CC(=O)O.CC(=O)O.[Pd]",
+          "reaction_role": "CATALYST"
+        }
+      ],
+      "base": [
+        {
+          "value": "CC(C)(C)[O-].[Na+]",
+          "reaction_role": "REAGENT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-00005539a1e04c809a9a78647bea649c",
+    "raw": {
+      "aryl halide": [
+        {
+          "value": "CC1=C(C=C(C=C1)NC(=O)C2=CC3=C(C=C2)OCCO3)NC(=O)C4=CN=C(C=C4)Cl",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "solvent": [
+        {
+          "value": "CC1=CC=CC=C1",
+          "reaction_role": "SOLVENT"
+        }
+      ],
+      "amine": [
+        {
+          "value": "CN1CCN(CC1)CC2=CC(=CC=C2)N",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "ligand": [],
+      "metal": [
+        {
+          "value": "CC1(C2=C(C(=CC=C2)P(C3=CC=CC=C3)C4=CC=CC=C4)OC5=C1C=CC=C5P(C6=CC=CC=C6)C7=CC=CC=C7)C",
+          "reaction_role": "CATALYST"
+        },
+        {
+          "value": "C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.[Pd].[Pd]",
+          "reaction_role": "CATALYST"
+        }
+      ],
+      "base": [
+        {
+          "value": "CC(C)(C)[O-].[Na+]",
+          "reaction_role": "REAGENT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-00005539a1e04c809a9a78647bea649c",
+    "raw": {
+      "aryl halide": [
+        {
+          "value": "C1=CC(=NC(=C1)Cl)C(F)(F)F",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "solvent": [
+        {
+          "value": "C1COCCO1",
+          "reaction_role": "SOLVENT"
+        }
+      ],
+      "amine": [
+        {
+          "value": "CCOC(=O)C1=CN=C(O1)N",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "ligand": [],
+      "metal": [
+        {
+          "value": "CC1(C2=C(C(=CC=C2)P(C3=CC=CC=C3)C4=CC=CC=C4)OC5=C1C=CC=C5P(C6=CC=CC=C6)C7=CC=CC=C7)C",
+          "reaction_role": "CATALYST"
+        },
+        {
+          "value": "C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.C1=CC=C(C=C1)/C=C/C(=O)/C=C/C2=CC=CC=C2.[Pd].[Pd]",
+          "reaction_role": "CATALYST"
+        }
+      ],
+      "base": [
+        {
+          "value": "C(=O)([O-])[O-].[Cs+].[Cs+]",
+          "reaction_role": "REAGENT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-018fd0e1351f4fd09b20fcddd97b4c7a",
+    "raw": {
+      "aryl halide": [],
+      "solvent": [],
+      "amine": [],
+      "ligand": [],
+      "metal": [],
+      "base": [],
+      "m4": [
+        {
+          "value": "N-chlorosuccinimide; ClN1C(CCC1=O)=O; InChI=1S/C4H4ClNO2/c5-6-3(7)1-2-4(6)8/h1-2H2",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "m5": [
+        {
+          "value": "dimethylimine",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "m3": [
+        {
+          "value": "sulfur dioxide; S(=O)=O; InChI=1S/O2S/c1-3-2",
+          "reaction_role": "REACTANT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-018fd0e1351f4fd09b20fcddd97b4c7a",
+    "raw": {
+      "aryl halide": [],
+      "solvent": [],
+      "amine": [],
+      "ligand": [],
+      "metal": [],
+      "base": []
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-018fd0e1351f4fd09b20fcddd97b4c7a",
+    "raw": {
+      "aryl halide": [],
+      "solvent": [],
+      "amine": [],
+      "ligand": [],
+      "metal": [],
+      "base": [],
+      "m4": [
+        {
+          "value": "ethyl acetate; C(C)(=O)OCC; InChI=1S/C4H8O2/c1-3-6-4(2)5/h3H2,1-2H3",
+          "reaction_role": "REACTANT"
+        }
+      ]
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-018fd0e1351f4fd09b20fcddd97b4c7a",
+    "raw": {
+      "aryl halide": [],
+      "solvent": [],
+      "amine": [],
+      "ligand": [],
+      "metal": [],
+      "base": []
+    }
+  },
+  {
+    "dataset_id": "ord_dataset-018fd0e1351f4fd09b20fcddd97b4c7a",
+    "raw": {
+      "aryl halide": [],
+      "solvent": [],
+      "amine": [],
+      "ligand": [],
+      "metal": [],
+      "base": [],
+      "m1": [
+        {
+          "value": "3-amino-N-{2-[4-(4-fluorobenzoyl)piperidino]ethyl}-N-(phenyl)benzamide; NC=1C=C(C(=O)N(C2=CC=CC=C2)CCN2CCC(CC2)C(C2=CC=C(C=C2)F)=O)C=CC1; InChI=1S/C27H28FN3O2/c28-23-11-9-20(10-12-23)26(32)21-13-15-30(16-14-21)17-18-31(25-7-2-1-3-8-25)27(33)22-5-4-6-24(29)19-22/h1-12,19,21H,13-18,29H2",
+          "reaction_role": "REACTANT"
+        }
+      ],
+      "m2": [
+        {
+          "value": "acetic anhydride; C(C)(=O)OC(C)=O; InChI=1S/C4H6O3/c1-3(5)7-4(2)6/h1-2H3",
+          "reaction_role": "REACTANT"
+        }
+      ]
+    }
+  }
+]
